@@ -37,11 +37,16 @@ Python 3.11+:
 ```bash
 python -m venv .venv
 # Activate the environment, then:
-pip install -r requirements.txt
+pip install -r requirements-comparison.txt
 python train.py --seed 53 --players 9000 --as-of-day 500 --output results/metrics.json
 python -m unittest discover -s tests -v
 ```
 
-All data is generated locally; dependencies are pinned. Five tests cover D8/D90 boundaries, maturity, duplicate transactions, leakage guards and a financial metric. The included static SVG is generated from the published synthetic results. The project does not provide forecast intervals: these point models alone do not establish valid intervals for cohort revenue. Use a separately validated resampling or probabilistic approach, with special care for heavy tails and temporal dependence.
+All data is generated locally; dependencies are pinned. Tests cover D8/D90 boundaries, maturity, duplicate transactions, leakage guards and a financial metric. The included static SVG is generated from the published synthetic results. The project does not provide forecast intervals: these point models alone do not establish valid intervals for cohort revenue. Use a separately validated resampling or probabilistic approach, with special care for heavy tails and temporal dependence.
 
 Before any deployment, validate event completeness, transaction idempotency, refund attribution, cohort stability, calibration, cost data and performance on multiple later periods. The training evaluation does not save or serve a production model. Related: [observed cohort LTV in SQL](https://github.com/anna-karpova-product-data/game-telemetry-retention-ltv).
+
+
+## Extended comparison: nine methods on repeat-purchase data
+
+The file [comparison.md](comparison.md) compares all requested approaches on **a separate synthetic population**, with multiple purchases and active/inactive states. It is distinct from the earlier single-purchase benchmark above. Run `python compare_methods.py` to regenerate its results.

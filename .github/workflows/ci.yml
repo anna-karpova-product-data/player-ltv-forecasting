@@ -8,6 +8,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements-comparison.txt
       - run: python -m unittest discover -s tests -v
       - run: python train.py --players 4000 --output /tmp/metrics.json
+      - run: python compare_methods.py --players 4000 --output /tmp/comparison.json

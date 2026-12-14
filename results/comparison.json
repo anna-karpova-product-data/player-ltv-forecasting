@@ -1,0 +1,144 @@
+{
+  "seed": 53,
+  "players": 9000,
+  "splits": {
+    "train": 2500,
+    "validation": 1250,
+    "test": 750
+  },
+  "synthetic_assumptions": "No refunds, one purchase at most per day; D0-D7 features, D8-D90 target.",
+  "bayes_expected_total_95_credible_interval": [
+    33139.0,
+    43047.96
+  ],
+  "bayes_interval_note": "Posterior interval for conditional expected revenue, fixed empirical priors and independence assumptions; excludes outcome noise, prior estimation and structural uncertainty.",
+  "catboost_depth": 3,
+  "bgnbd_train_payers": 666,
+  "gamma_gamma_train_repeat_payers": 155,
+  "bgnbd_test_payers": 220,
+  "bgnbd_numerical_fallback_count": 48,
+  "cohort_multiplier": 4.9929,
+  "markov_transition": [
+    [
+      0.9246,
+      0.0754
+    ],
+    [
+      0.2882,
+      0.7118
+    ]
+  ],
+  "test": {
+    "cohort_multiplier": {
+      "mae": 35.074,
+      "rmse": 73.222,
+      "actual_total": 17118.77,
+      "predicted_total": 18344.77,
+      "bias_pct": 7.16,
+      "top_10pct_revenue_share": 0.1625
+    },
+    "historical_mean": {
+      "mae": 25.489,
+      "rmse": 40.546,
+      "actual_total": 17118.77,
+      "predicted_total": 18217.47,
+      "bias_pct": 6.42,
+      "top_10pct_revenue_share": 0.0786
+    },
+    "direct_ridge": {
+      "mae": 25.23,
+      "rmse": 40.052,
+      "actual_total": 17118.77,
+      "predicted_total": 18524.67,
+      "bias_pct": 8.21,
+      "top_10pct_revenue_share": 0.1735
+    },
+    "logistic_gamma_two_part": {
+      "mae": 24.947,
+      "rmse": 39.901,
+      "actual_total": 17118.77,
+      "predicted_total": 18117.49,
+      "bias_pct": 5.83,
+      "top_10pct_revenue_share": 0.198
+    },
+    "catboost_two_part": {
+      "mae": 26.266,
+      "rmse": 42.639,
+      "actual_total": 17118.77,
+      "predicted_total": 19428.58,
+      "bias_pct": 13.49,
+      "top_10pct_revenue_share": 0.1733
+    },
+    "first_gap_survival": {
+      "mae": 22.692,
+      "rmse": 46.3,
+      "actual_total": 17118.77,
+      "predicted_total": 316.67,
+      "bias_pct": -98.15,
+      "top_10pct_revenue_share": 0.0786
+    },
+    "markov_active_inactive": {
+      "mae": 25.431,
+      "rmse": 40.529,
+      "actual_total": 17118.77,
+      "predicted_total": 18164.79,
+      "bias_pct": 6.11,
+      "top_10pct_revenue_share": 0.0949
+    },
+    "empirical_bayes_beta_inverse_gamma": {
+      "mae": 43.298,
+      "rmse": 66.432,
+      "actual_total": 17118.77,
+      "predicted_total": 38127.0,
+      "bias_pct": 122.72,
+      "top_10pct_revenue_share": 0.1734
+    },
+    "bgnbd_gamma_gamma_hybrid": {
+      "mae": 26.959,
+      "rmse": 49.327,
+      "actual_total": 17118.77,
+      "predicted_total": 15225.76,
+      "bias_pct": -11.06,
+      "top_10pct_revenue_share": 0.1732
+    }
+  },
+  "test_error_bootstrap_ci_mean_usd": {
+    "cohort_multiplier": [
+      -4.119,
+      6.709
+    ],
+    "historical_mean": [
+      -1.404,
+      4.213
+    ],
+    "direct_ridge": [
+      -1.059,
+      4.334
+    ],
+    "logistic_gamma_two_part": [
+      -1.813,
+      4.348
+    ],
+    "catboost_two_part": [
+      -0.016,
+      5.924
+    ],
+    "first_gap_survival": [
+      -25.273,
+      -19.646
+    ],
+    "markov_active_inactive": [
+      -1.68,
+      4.257
+    ],
+    "empirical_bayes_beta_inverse_gamma": [
+      23.773,
+      32.153
+    ],
+    "bgnbd_gamma_gamma_hybrid": [
+      -6.565,
+      0.762
+    ]
+  },
+  "interval_note": "Paired test-player bootstrap for mean error, fixed trained model; not future-revenue prediction intervals."
+}
