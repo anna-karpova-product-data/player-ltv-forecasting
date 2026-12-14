@@ -1,0 +1,103 @@
+{
+  "seed": 53,
+  "players": 9000,
+  "as_of_day": 500,
+  "results": {
+    "mature_n": 9000,
+    "immature_excluded": 0,
+    "train_n": 2500,
+    "validation_n": 1250,
+    "test_n": 750,
+    "validation_mae": {
+      "direct_ridge": 8.0486,
+      "two_part": 8.0178
+    },
+    "selected_params": {
+      "ridge_alpha": 100.0,
+      "logistic_C": 10.0
+    },
+    "test": {
+      "historical_mean": {
+        "mae": 7.0139,
+        "rmse": 17.06,
+        "actual_usd": 2956.91,
+        "predicted_usd": 3298.3,
+        "revenue_bias_pct": 11.55,
+        "top_10pct_revenue_share": 0.0974
+      },
+      "direct_ridge": {
+        "mae": 7.0949,
+        "rmse": 17.1137,
+        "actual_usd": 2956.91,
+        "predicted_usd": 3343.67,
+        "revenue_bias_pct": 13.08,
+        "top_10pct_revenue_share": 0.1155
+      },
+      "two_part": {
+        "mae": 7.0712,
+        "rmse": 17.1066,
+        "actual_usd": 2956.91,
+        "predicted_usd": 3328.95,
+        "revenue_bias_pct": 12.58,
+        "top_10pct_revenue_share": 0.1217
+      }
+    },
+    "cohorts": [
+      {
+        "join_days": "330-339",
+        "players": 250,
+        "actual_usd": 965.27,
+        "historical_mean_usd": 1099.43,
+        "direct_ridge_usd": 1102.59,
+        "two_part_usd": 1102.23
+      },
+      {
+        "join_days": "340-349",
+        "players": 250,
+        "actual_usd": 874.48,
+        "historical_mean_usd": 1099.43,
+        "direct_ridge_usd": 1105.89,
+        "two_part_usd": 1100.43
+      },
+      {
+        "join_days": "350-359",
+        "players": 250,
+        "actual_usd": 1117.16,
+        "historical_mean_usd": 1099.43,
+        "direct_ridge_usd": 1135.19,
+        "two_part_usd": 1126.29
+      }
+    ],
+    "sensitivity_excluding_top_1pct_target": {
+      "threshold_usd": 62.49,
+      "n": 742,
+      "results": {
+        "historical_mean": {
+          "mae": 5.67,
+          "rmse": 8.221,
+          "actual_usd": 1868.43,
+          "predicted_usd": 3263.12,
+          "revenue_bias_pct": 74.64,
+          "top_10pct_revenue_share": 0.0845
+        },
+        "direct_ridge": {
+          "mae": 5.7488,
+          "rmse": 8.3161,
+          "actual_usd": 1868.43,
+          "predicted_usd": 3310.77,
+          "revenue_bias_pct": 77.2,
+          "top_10pct_revenue_share": 0.0625
+        },
+        "two_part": {
+          "mae": 5.7248,
+          "rmse": 8.2948,
+          "actual_usd": 1868.43,
+          "predicted_usd": 3296.12,
+          "revenue_bias_pct": 76.41,
+          "top_10pct_revenue_share": 0.0932
+        }
+      },
+      "note": "Retrospective stress test using future outcomes, not a deployable targeting rule; do not use this test to select a model."
+    }
+  }
+}
