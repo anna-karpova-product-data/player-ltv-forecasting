@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
 <rect width="760" height="330" fill="white"/><text x="25" y="25" font-size="17" font-family="sans-serif">Synthetic future net revenue by test cohort (USD)</text>
-<rect x="95" y="115.21" width="36" height="144.79" fill="#283b61"/><text x="95" y="108.21" font-size="10" font-family="sans-serif">965</text>
-<rect x="140" y="95.09" width="36" height="164.91" fill="#d18235"/><text x="140" y="88.09" font-size="10" font-family="sans-serif">1099</text>
-<rect x="185" y="94.67" width="36" height="165.33" fill="#63947c"/><text x="185" y="87.67" font-size="10" font-family="sans-serif">1102</text>
+<rect x="95" y="115.21" width="36" height="144.79" fill="#2143e7" fill-opacity="0.7"/><text x="95" y="108.21" font-size="10" font-family="sans-serif">965</text>
+<rect x="140" y="95.09" width="36" height="164.91" fill="#a41fc8" fill-opacity="0.7"/><text x="140" y="88.09" font-size="10" font-family="sans-serif">1099</text>
+<rect x="185" y="94.67" width="36" height="165.33" fill="#e84929" fill-opacity="0.7"/><text x="185" y="87.67" font-size="10" font-family="sans-serif">1102</text>
 <text x="105" y="280" font-size="12" font-family="sans-serif">Days 330-339</text>
-<rect x="305" y="128.83" width="36" height="131.17" fill="#283b61"/><text x="305" y="121.83" font-size="10" font-family="sans-serif">874</text>
-<rect x="350" y="95.09" width="36" height="164.91" fill="#d18235"/><text x="350" y="88.09" font-size="10" font-family="sans-serif">1099</text>
-<rect x="395" y="94.94" width="36" height="165.06" fill="#63947c"/><text x="395" y="87.94" font-size="10" font-family="sans-serif">1100</text>
+<rect x="305" y="128.83" width="36" height="131.17" fill="#2143e7" fill-opacity="0.7"/><text x="305" y="121.83" font-size="10" font-family="sans-serif">874</text>
+<rect x="350" y="95.09" width="36" height="164.91" fill="#a41fc8" fill-opacity="0.7"/><text x="350" y="88.09" font-size="10" font-family="sans-serif">1099</text>
+<rect x="395" y="94.94" width="36" height="165.06" fill="#e84929" fill-opacity="0.7"/><text x="395" y="87.94" font-size="10" font-family="sans-serif">1100</text>
 <text x="315" y="280" font-size="12" font-family="sans-serif">Days 340-349</text>
-<rect x="515" y="92.43" width="36" height="167.57" fill="#283b61"/><text x="515" y="85.43" font-size="10" font-family="sans-serif">1117</text>
-<rect x="560" y="95.09" width="36" height="164.91" fill="#d18235"/><text x="560" y="88.09" font-size="10" font-family="sans-serif">1099</text>
-<rect x="605" y="91.06" width="36" height="168.94" fill="#63947c"/><text x="605" y="84.06" font-size="10" font-family="sans-serif">1126</text>
+<rect x="515" y="92.43" width="36" height="167.57" fill="#2143e7" fill-opacity="0.7"/><text x="515" y="85.43" font-size="10" font-family="sans-serif">1117</text>
+<rect x="560" y="95.09" width="36" height="164.91" fill="#a41fc8" fill-opacity="0.7"/><text x="560" y="88.09" font-size="10" font-family="sans-serif">1099</text>
+<rect x="605" y="91.06" width="36" height="168.94" fill="#e84929" fill-opacity="0.7"/><text x="605" y="84.06" font-size="10" font-family="sans-serif">1126</text>
 <text x="525" y="280" font-size="12" font-family="sans-serif">Days 350-359</text>
-<rect x="25" y="300" width="12" height="12" fill="#283b61"/><text x="43" y="311" font-size="12" font-family="sans-serif">Actual</text>
-<rect x="200" y="300" width="12" height="12" fill="#d18235"/><text x="218" y="311" font-size="12" font-family="sans-serif">Historical mean</text>
-<rect x="375" y="300" width="12" height="12" fill="#63947c"/><text x="393" y="311" font-size="12" font-family="sans-serif">Two-part</text>
+<rect x="25" y="300" width="12" height="12" fill="#2143e7" fill-opacity="0.7"/><text x="43" y="311" font-size="12" font-family="sans-serif">Actual</text>
+<rect x="200" y="300" width="12" height="12" fill="#a41fc8" fill-opacity="0.7"/><text x="218" y="311" font-size="12" font-family="sans-serif">Historical mean</text>
+<rect x="375" y="300" width="12" height="12" fill="#e84929" fill-opacity="0.7"/><text x="393" y="311" font-size="12" font-family="sans-serif">Two-part</text>
 </svg>
